@@ -2,62 +2,38 @@ import "./styles.css";
 import QRCode from "qrcode";
 import { campaign } from "./config.js";
 import { buildUpiUri, parseAmount, formatINR, isValidUpiId } from "./upi.js";
+import { createTreeScene } from "./tree.js";
+import { createIcons, ScrollText, Hourglass, TrendingDown, Gavel, Landmark, FileText, Sprout } from "lucide";
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/* Plumbing diagram ---------------------------------------------------- */
-const steps = {
-  broken: [
-    ["Money stays at the top", "State and Union funds sit with Shillong Secretariat departments. No formula decides how they are shared."],
-    ["Departments hold the tap", "DCA and the Finance Department must approve spending under Rule 4. The three councils’ budgets add up to under 3% of state spending."],
-    ["Royalties and grants leak", "Paragraph 9 royalty shares are left to negotiation, and Article 275(1) tribal grants are spent by state departments, not the councils."],
-    ["Councils and villages run dry", "ADC salaries fall into arrears, Iewduh has no civic budget, and West Khasi Hills, the poorest district, grew poorer."],
-  ],
-  fixed: [
-    ["The Act sets the formula", "Enforcing Act No. 4 of 2012 sets up the Commission, which recommends a share for separate ADC accounts. We propose the 40-40-20 formula."],
-    ["Secretariat checks, fast", "Officers verify rates and PFMS entries within 15 working days, with no power to veto projects."],
-    ["Councils decide and build", "The elected ADC Executive gives final sanction; 80% of funds are locked for capital works."],
-    ["Villages sign off", "Headmen, Nokmas and Dollois receive an honorarium and co-sign a social audit before any contractor is paid."],
-  ],
-};
-
-function initPlumbing() {
-  const fig = $(".plumbing");
-  const list = $("#plumbing-steps");
-  const buttons = $$(".segmented button", fig);
-
-  const render = (mode) => {
-    fig.dataset.state = mode;
-    buttons.forEach((b) => {
-      const on = b.dataset.mode === mode;
-      b.setAttribute("aria-checked", String(on));
-      b.tabIndex = on ? 0 : -1;
-    });
-    list.replaceChildren(
-      ...steps[mode].map(([title, text]) => {
-        const li = document.createElement("li");
-        const strong = document.createElement("strong");
-        strong.textContent = title;
-        li.append(strong, text);
-        return li;
-      })
-    );
-  };
-
+/* Tree of public money ------------------------------------------------ */
+function initTree() {
+  const fig = $(".tree-scene");
+  const buttons = $$(".switch button", fig);
+  const panels = $$(".tree-panel-state", fig);
+  const scene = createTreeScene(fig, {
+    onChange: (mode) => {
+      buttons.forEach((b) => {
+        const on = b.dataset.mode === mode;
+        b.setAttribute("aria-checked", String(on));
+        b.tabIndex = on ? 0 : -1;
+      });
+      panels.forEach((p) => (p.hidden = p.dataset.for !== mode));
+    },
+  });
   buttons.forEach((b, i) => {
-    b.addEventListener("click", () => render(b.dataset.mode));
+    b.addEventListener("click", () => scene.set(b.dataset.mode));
     b.addEventListener("keydown", (e) => {
-      if (!["ArrowLeft", "ArrowRight"].includes(e.key)) return;
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
       e.preventDefault();
-      const next = buttons[(i + (e.key === "ArrowRight" ? 1 : -1) + buttons.length) % buttons.length];
-      render(next.dataset.mode);
+      const next = buttons[(i + 1) % buttons.length];
+      scene.set(next.dataset.mode);
       next.focus();
     });
   });
-
-  render("broken");
 }
 
 /* Accordion: expand / collapse all ------------------------------------ */
@@ -229,7 +205,11 @@ function initContribute() {
   });
 }
 
-initPlumbing();
+initTree();
+createIcons({
+  icons: { ScrollText, Hourglass, TrendingDown, Gavel, Landmark, FileText, Sprout },
+  attrs: { "stroke-width": 1.6 },
+});
 initAccordion();
 initSimulator();
 initContribute();

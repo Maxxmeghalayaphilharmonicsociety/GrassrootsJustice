@@ -28,308 +28,110 @@
         <span class="brand-name">Grassroots Justice</span>
       </a>
       <nav class="topnav" aria-label="Sections">
-        <a href="#case">The case</a>
-        <a href="#loopholes">Loopholes</a>
+        <a href="#story">How it works</a>
         <a href="#need">Who’s left behind</a>
-        <a href="#plan">The plan</a>
-        <a href="#evidence">Evidence</a>
-        <a href="#roadmap">Roadmap</a>
+        <a href="#ask">Our ask</a>
+        <a href="#plan">The formula</a>
+        <a href="#case">The full case</a>
       </nav>
       <a href="#contribute" class="btn btn-primary btn-small">Contribute</a>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero: the plumbing -->
+    <!-- Hero: the tree of public money -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap">
         <p class="motto">Our rights. Our resources. Our future.</p>
         <div class="hero-grid">
-          <h1 id="hero-title" class="display">Meghalaya passed a law in 2012 to share public money by formula. It has never been used.</h1>
+          <h1 id="hero-title" class="display">Meghalaya’s money is not reaching its villages.</h1>
           <div class="hero-side">
-          <p class="lead">
-            About 97% of Meghalaya’s land is under Sixth Schedule tribal governance, and 86% of its people are Scheduled Tribes. Yet the three District Councils’ entire budgets add up to less than 3% of state spending, and the State Finance Commission Act has been ignored for more than 14 years. This citizen PIL asks the High Court of Meghalaya to enforce it.
-          </p>
-          <div class="hero-actions">
-            <a href="#contribute" class="btn btn-primary">Contribute via UPI</a>
-            <a href="#case" class="btn btn-quiet">Read the case</a>
-          </div>
-          </div>
-        </div>
-
-        <figure class="plumbing" data-state="broken">
-          <div class="plumbing-head">
-            <figcaption id="plumbing-caption">Where the money goes</figcaption>
-            <div class="segmented" role="radiogroup" aria-labelledby="plumbing-caption">
-              <button type="button" role="radio" aria-checked="true" data-mode="broken">Today</button>
-              <button type="button" role="radio" aria-checked="false" data-mode="fixed">Under the 2012 Act</button>
+            <p class="lead">A 2012 law says the State must share public funds with the District Councils by a fair formula. It has never been used. We are asking the High Court to enforce it.</p>
+            <div class="hero-actions">
+              <a href="#contribute" class="btn btn-primary">Contribute via UPI</a>
+              <a href="#story" class="btn btn-quiet">How it works</a>
             </div>
           </div>
+        </div>
+      </div>
 
-          <p class="swipe-hint">Swipe sideways to follow the money.</p>
-          <div class="plumbing-scroll">
-            <svg class="pipes" viewBox="0 84 1200 310" role="img" aria-labelledby="pipes-title">
-              <title id="pipes-title">Diagram of public money flowing from the state budget to district councils and villages</title>
-              <defs>
-                <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-                  <line x1="0" y1="0" x2="0" y2="8" stroke="currentColor" stroke-width="3" opacity=".18"/>
-                </pattern>
-              </defs>
-
-              <!-- Shared: state budget reservoir -->
-              <g class="node node-source">
-                <rect x="20" y="100" width="190" height="220" rx="4"/>
-                <text x="40" y="140" class="t-small t-inv">State budget</text>
-                <text x="40" y="188" class="t-big t-inv">₹32,023</text>
-                <text x="40" y="214" class="t-small t-inv">crore, FY 2026–27</text>
-                <text x="40" y="236" class="t-small t-inv">(gross)</text>
-              </g>
-
-              <!-- TODAY -->
-              <g class="state state-broken">
-                <path class="pipe" d="M210 210 H470" stroke-width="56"/>
-                <path class="flow" d="M210 210 H470" />
-
-                <g class="node node-block">
-                  <rect x="470" y="120" width="220" height="180" rx="4"/>
-                  <text x="490" y="158" class="t-mid t-inv">Shillong line</text>
-                  <text x="490" y="184" class="t-mid t-inv">departments</text>
-                  <text x="490" y="226" class="t-small t-inv">DCA and Finance sign-off</text>
-                  <text x="490" y="248" class="t-small t-inv">under Rule 4.</text>
-                  <text x="490" y="270" class="t-small t-inv">No formula used.</text>
-                </g>
-
-                <!-- leaks -->
-                <path class="leak" d="M300 238 V372"/>
-                <text x="312" y="356" class="t-small t-block">Para 9 royalties:</text>
-                <text x="312" y="376" class="t-small t-muted">shares left to negotiation</text>
-                <path class="leak" d="M580 300 V372"/>
-                <text x="592" y="356" class="t-small t-block">Art. 275(1) grants:</text>
-                <text x="592" y="376" class="t-small t-muted">spent by state departments</text>
-
-                <!-- trickle to councils -->
-                <path class="pipe thin" d="M690 210 C760 210 760 130 830 130"/>
-                <path class="pipe thin" d="M690 210 H830"/>
-                <path class="pipe thin" d="M690 210 C760 210 760 290 830 290"/>
-                <path class="flow thin" d="M690 210 H830"/>
-
-                <g class="node node-council">
-                  <rect x="830" y="100" width="180" height="60" rx="4"/>
-                  <text x="846" y="126" class="t-mid">KHADC</text>
-                  <text x="846" y="147" class="t-small t-block">₹85.50 Cr (Union FC)</text>
-                  <rect x="830" y="180" width="180" height="60" rx="4"/>
-                  <text x="846" y="206" class="t-mid">JHADC</text>
-                  <text x="846" y="227" class="t-small t-block">₹28 Cr (Union FC)</text>
-                  <rect x="830" y="260" width="180" height="60" rx="4"/>
-                  <text x="846" y="286" class="t-mid">GHADC</text>
-                  <text x="846" y="307" class="t-small t-block">₹76 Cr (Union FC)</text>
-                </g>
-
-                <path class="pipe dry" d="M1010 210 H1040"/>
-                <g class="node node-village dry">
-                  <rect x="1040" y="100" width="140" height="220" rx="4" fill="url(#hatch)"/>
-                  <text x="1056" y="134" class="t-mid">Villages</text>
-                  <text x="1056" y="162" class="t-small t-muted">Dorbar Shnong,</text>
-                  <text x="1056" y="182" class="t-small t-muted">Nokma, Doloi</text>
-                  <text x="1056" y="290" class="t-small t-block">No civic funds</text>
-                </g>
-              </g>
-
-              <!-- UNDER THE ACT -->
-              <g class="state state-fixed">
-                <path class="pipe" d="M210 210 H330" stroke-width="56"/>
-                <path class="flow" d="M210 210 H330"/>
-
-                <g class="node node-law">
-                  <rect x="330" y="150" width="170" height="120" rx="4"/>
-                  <text x="346" y="182" class="t-mid">Finance</text>
-                  <text x="346" y="206" class="t-mid">Commission</text>
-                  <text x="346" y="238" class="t-small t-muted">Recommends the</text>
-                  <text x="346" y="256" class="t-small t-muted">councils’ share</text>
-                </g>
-
-                <!-- 40 / 40 / 20 streams -->
-                <path class="pipe" stroke-width="22" d="M500 186 C560 186 560 130 640 130 H690"/>
-                <path class="pipe" stroke-width="22" d="M500 210 H690"/>
-                <path class="pipe" stroke-width="11" d="M500 238 C560 238 560 290 640 290 H690"/>
-                <path class="flow" d="M500 186 C560 186 560 130 640 130 H690"/>
-                <path class="flow" d="M500 210 H690"/>
-                <path class="flow thin" d="M500 238 C560 238 560 290 640 290 H690"/>
-                <text x="560" y="108" class="t-small">Population 40%</text>
-                <text x="560" y="192" class="t-small">Area and forest 40%</text>
-                <text x="560" y="326" class="t-small">Equity 20%</text>
-
-                <g class="node node-council ok">
-                  <rect x="690" y="100" width="170" height="220" rx="4"/>
-                  <text x="706" y="134" class="t-mid">Separate ADC</text>
-                  <text x="706" y="158" class="t-mid">accounts</text>
-                  <text x="706" y="196" class="t-small t-muted">KHADC, JHADC,</text>
-                  <text x="706" y="216" class="t-small t-muted">GHADC</text>
-                  <text x="706" y="268" class="t-small t-ok">Secretariat checks</text>
-                  <text x="706" y="288" class="t-small t-ok">in 15 days, no veto</text>
-                </g>
-
-                <!-- 80 / 20 -->
-                <path class="pipe" stroke-width="36" d="M860 170 H1040"/>
-                <path class="pipe" stroke-width="10" d="M860 262 H1040"/>
-                <path class="flow" d="M860 170 H1040"/>
-                <path class="flow thin" d="M860 262 H1040"/>
-                <text x="880" y="140" class="t-small">80% capital works</text>
-                <text x="880" y="294" class="t-small">20% staff and headmen</text>
-
-                <g class="node node-village ok">
-                  <rect x="1040" y="100" width="140" height="220" rx="4"/>
-                  <text x="1056" y="134" class="t-mid">Villages</text>
-                  <text x="1056" y="162" class="t-small t-muted">Dorbar Shnong,</text>
-                  <text x="1056" y="182" class="t-small t-muted">Nokma, Doloi</text>
-                  <text x="1056" y="254" class="t-small t-ok">Social audit</text>
-                  <text x="1056" y="274" class="t-small t-ok">signs off before</text>
-                  <text x="1056" y="294" class="t-small t-ok">payment</text>
-                </g>
-              </g>
-            </svg>
+      <figure class="tree-scene" data-state="dry" aria-labelledby="tree-caption">
+        <div class="tree-bar">
+          <span class="tree-bar-label" id="tree-caption">The tree of public money</span>
+          <div class="switch" role="radiogroup" aria-label="Show">
+            <button type="button" role="radio" aria-checked="true" data-mode="dry">Today</button>
+            <button type="button" role="radio" aria-checked="false" data-mode="bloom">Under the 2012 Act</button>
           </div>
-
-          <ol class="steps" id="plumbing-steps" aria-live="polite"></ol>
-        </figure>
-      </div>
+        </div>
+        <div class="tree-stage" role="img" aria-label="A tree rooted in Shillong stands on a map of Meghalaya, with a limb reaching each district."></div>
+        <div class="tree-panel">
+          <div class="tree-panel-state" data-for="dry">
+            <p class="tree-panel-title">Today: almost every rupee is decided in Shillong</p>
+            <div class="split" aria-hidden="true">
+              <span class="split-state" style="flex:97.1"></span><span class="split-adc" style="flex:2.9"></span>
+            </div>
+            <div class="split-legend">
+              <span><b class="key key-state"></b>About 97% is spent by State departments</span>
+              <span><b class="key key-adc"></b>Under 3% by the three District Councils that govern 97% of the land</span>
+            </div>
+            <p class="tree-panel-note">District Council budgets of about ₹733 crore against a state outlay of ₹25,574 crore, 2024–25.</p>
+          </div>
+          <div class="tree-panel-state" data-for="bloom" hidden>
+            <p class="tree-panel-title">Under the 2012 Act: a commission shares the money by formula</p>
+            <div class="split split-formula" aria-hidden="true">
+              <span style="flex:40">40%</span><span style="flex:40">40%</span><span style="flex:20">20%</span>
+            </div>
+            <div class="split-legend split-legend-3">
+              <span style="flex:40"><b class="key key-pop"></b>Tribal population: health, schools, water</span>
+              <span style="flex:40"><b class="key key-area"></b>Area and forest: roads in hill terrain, conservation</span>
+              <span style="flex:20"><b class="key key-need"></b>Need: the poorest areas first</span>
+            </div>
+            <p class="tree-panel-note">The formula is our proposal to the Commission. Every limb of the tree reaches a district; every district gets its share.</p>
+          </div>
+        </div>
+      </figure>
     </section>
 
-    <!-- Pillars -->
-    <section class="pillars" aria-label="What the campaign stands for">
-      <div class="wrap pillars-grid">
-        <div>
-          <h2>Our rights</h2>
-          <p>Constitutional protections, tribal rights and self-governance.</p>
-        </div>
-        <div>
-          <h2>Our resources</h2>
-          <p>Fair fiscal devolution, mineral royalties and accountable public finance.</p>
-        </div>
-        <div>
-          <h2>Our future</h2>
-          <p>Stronger grassroots institutions and real community participation.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- The case -->
-    <section class="section" id="case" aria-labelledby="case-title">
+    <!-- The story in four steps -->
+    <section class="section story" id="story" aria-labelledby="story-title">
       <div class="wrap">
-        <header class="sec-head">
-          <h2 id="case-title" class="h2">Why this case is needed</h2>
-          <p>We are not asking to abolish departments or wait for Parliament to amend the Constitution. We are asking the court to make the government follow a law it already passed.</p>
-        </header>
-
-        <div class="petitioners">
-          <p class="petitioners-label">Joint petitioners</p>
-          <ul>
-            <li><strong>Dr. Marc Nongmaithem</strong>, policy researcher and participant in the February 2026 pre-budget consultation</li>
-            <li><strong>Smti. Agnes Kharshiing</strong>, President of CSWO and anti-corruption campaigner</li>
-          </ul>
-        </div>
-
-        <div class="two-col">
-          <article class="prose">
-            <h3>The goal: keep the ship sailing, fix the plumbing</h3>
-            <p>
-              The petition seeks a <strong>writ of mandamus</strong> from the High Court of Meghalaya, and the Supreme Court of India if needed, to enforce <strong>the Meghalaya State Finance Commission Act, 2012 (Act No. 4 of 2012)</strong>.
-            </p>
-            <dl class="defs">
-              <dt>Formula devolution</dt>
-              <dd>Replace discretionary handouts with a 40-40-20 formula that pays straight into separate consolidated ADC accounts.</dd>
-              <dt>Three-tier administration</dt>
-              <dd>State officers stay in the Secretariat for technical and financial pre-audit. Final sanction moves to the ADCs and traditional bodies: Dorbar Shnongs, Nokmas and Dollois.</dd>
-              <dt>Audit locks</dt>
-              <dd>An 80:20 development-to-establishment spending cap on a tamper-proof ledger, with CAG audits and village social audits.</dd>
-            </dl>
-          </article>
-
-          <article class="prose">
-            <h3>The justification: hoarded budgets feed the mafias</h3>
-            <p>
-              Our case is that illegal syndicates and contractor capture grow where public funds never reach the community. 55 of the 60 Assembly seats are reserved for Scheduled Tribes, yet development money is still decided department by department in Shillong.
-            </p>
-            <dl class="defs">
-              <dt>Fiscal starvation</dt>
-              <dd>The three District Councils run on combined budgets of about ₹733 crore, under 3% of the 2024–25 state outlay of ₹25,574 crore. KHADC’s largest outside grant for 2026–27, ₹85.50 crore, comes from the Union Finance Commission, not the State.</dd>
-              <dt>A proposal on the table</dt>
-              <dd>The 40-40-20 formula was submitted at the 6 February 2026 pre-budget consultation. On 14 February the Finance Department’s Budget Committee agreed to review it for a separate-account mechanism. According to the petitioner, who attended, officials accepted that no formula is used today but made one conditional on consensus among all three ADCs.</dd>
-              <dt>Bailouts with strings</dt>
-              <dd>In August 2025 the Cabinet offered to pay ADC staff salaries on condition of financial reforms, including a Principal Secretary from the IAS or senior MCS to oversee each council’s finances. JHADC and GHADC accepted; KHADC rejected it in June 2026. Help with salaries is not a fair share of development funds.</dd>
-            </dl>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Loopholes -->
-    <section class="section section-tint" id="loopholes" aria-labelledby="loopholes-title">
-      <div class="wrap">
-        <header class="sec-head sec-head-row">
-          <div>
-            <h2 id="loopholes-title" class="h2">Five gaps the petition documents</h2>
-            <p>Four statutory loopholes, and one constitutional argument the State is likely to raise.</p>
-          </div>
-          <div class="kb-actions">
-            <button type="button" class="btn btn-quiet btn-small" data-accordion="open">Expand all</button>
-            <button type="button" class="btn btn-quiet btn-small" data-accordion="close">Collapse all</button>
-          </div>
-        </header>
-
-        <div class="accordion">
-          <details open>
-            <summary><span>The dormant State Finance Commission Act, 2012</span></summary>
-            <div class="acc-body">
-              <p>In March 2012 the Meghalaya Legislative Assembly enacted Act No. 4 of 2012, and the Rules were notified in December 2013. Section 3(1) says the State Government <strong>shall</strong> constitute a State Finance Commission every five years to recommend a revenue-sharing formula for traditional bodies, municipalities and Autonomous District Councils.</p>
-              <p>Meghalaya is exempt from the Constitution’s own State Finance Commission requirement (Article 243M), so this Act is the State binding itself. The evaluation study prepared for the 16th Finance Commission records that, as of November 2023, the Commission had still not been constituted. An earlier attempt in January 2004 appointed a chairman and no other members.</p>
-              <p class="note">On 18 August 2025 the High Court of Meghalaya (Chief Justice I.P. Mukerji and Justice W. Diengdoh) ordered the State to constitute the Police Accountability Commission under the Meghalaya Police Act, 2010 within four months, rejecting the argument that other laws made it unnecessary. The State was “free to amend or repeal” the Act, “but till it is not done, the directions in our order have to be complied with.” The same reasoning applies here.</p>
-            </div>
-          </details>
-
-          <details>
-            <summary><span>DCA gatekeeping and Paragraph 9 mineral royalties</span></summary>
-            <div class="acc-body">
-              <p>The District Council Affairs Department does not run development schemes. It processes discretionary grants-in-aid, subject to Finance Department veto under Rule 4 of the Rules of Executive Business.</p>
-              <p>Under Paragraph 9 of the Sixth Schedule, District Councils are entitled to a share of royalties from mineral licences and leases in their areas, but only “as may be agreed upon” with the State, with disputes going to the Governor. There is no formula, so each council’s share is left to negotiation and delay.</p>
-            </div>
-          </details>
-
-          <details>
-            <summary><span>Article 275(1) tribal grants routed around the councils</span></summary>
-            <div class="acc-body">
-              <p>Article 275(1) provides Union grants-in-aid for the welfare of Scheduled Tribes and for raising the level of administration in tribal areas. The Ministry of Tribal Affairs releases this money to the State Government, not to the District Councils.</p>
-              <p>ADCs cannot submit proposals directly. Projects are chosen and run by State line departments such as PWD, PHE and Education, so the councils elected to govern tribal areas have no say over money meant for those areas.</p>
-            </div>
-          </details>
-
-          <details>
-            <summary><span>Civic gaps in Iewduh and New Shillong</span></summary>
-            <div class="acc-body">
-              <p>The Supreme Court held in 1975 that Mawkhar, including Iewduh (Bara Bazar), was never part of Shillong Municipality. The market falls under Hima Mylliem within KHADC’s territory, so the municipal board does not maintain it, and the council has no formula-based civic budget to do so. Police Bazar gets municipal upkeep while the tribal market next to it decays.</p>
-              <p>New Shillong Township is being built by a State agency, the New Shillong Township Development Authority, on land in the Khasi Hills. Neither an elected municipal body nor the District Council controls its civic budget.</p>
-            </div>
-          </details>
-
-          <details>
-            <summary><span>Why Paragraph 12A cannot block this PIL</span><em class="tag">Constitutional</em></summary>
-            <div class="acc-body">
-              <p>Some fear the Cabinet and Governor will use Paragraph 12A of the Sixth Schedule to override tribal fiscal autonomy. But Paragraph 12A only gives State Assembly laws precedence over District Council laws.</p>
-              <p class="note">This PIL enforces Act No. 4 of 2012, a law passed by the Meghalaya Legislative Assembly itself. Neither the Executive nor the Governor can use Paragraph 12A to disobey the State’s own statute.</p>
-            </div>
-          </details>
-        </div>
+        <h2 id="story-title" class="h2">The problem in four steps</h2>
+        <ol class="story-steps">
+          <li>
+            <i data-lucide="scroll-text" aria-hidden="true"></i>
+            <p class="story-big">2012</p>
+            <h3>A law is passed</h3>
+            <p>The State Finance Commission Act says a commission must decide, by formula, how much the District Councils get.</p>
+          </li>
+          <li>
+            <i data-lucide="hourglass" aria-hidden="true"></i>
+            <p class="story-big">14 years</p>
+            <h3>It is never used</h3>
+            <p>No commission has been set up, so the money is still handed out at the government’s discretion.</p>
+          </li>
+          <li>
+            <i data-lucide="trending-down" aria-hidden="true"></i>
+            <p class="story-big">Under 3%</p>
+            <h3>The councils are starved</h3>
+            <p>The councils that govern almost all of the land spend under 3% of what the State spends. Poverty in West Khasi Hills went up.</p>
+          </li>
+          <li>
+            <i data-lucide="gavel" aria-hidden="true"></i>
+            <p class="story-big">The ask</p>
+            <h3>We go to court</h3>
+            <p>In 2025 the High Court ordered the State to set up another commission it had ignored. We are asking it to do the same here.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
     <!-- Who is left behind -->
-    <section class="section" id="need" aria-labelledby="need-title">
+    <section class="section section-tint" id="need" aria-labelledby="need-title">
       <div class="wrap">
         <header class="sec-head">
           <h2 id="need-title" class="h2">Who is being left behind</h2>
-          <p>Spending decided department by department has not reached the places that need it most. A formula with a deprivation weight would.</p>
+          <p>Spending decided department by department has not reached the places that need it most.</p>
         </header>
-
         <div class="need">
           <div class="need-chart" role="img" aria-label="Multidimensional poverty, NFHS-5 (2019–21): India 14.96%, Meghalaya 27.79%, West Khasi Hills 52.48%">
             <p class="need-chart-title">Share of people who are multidimensionally poor, 2019–21</p>
@@ -345,27 +147,31 @@
             <div><dt>Councils cannot fill the gap</dt><dd>The three District Councils’ budgets total about ₹733 crore, under 3% of state spending, and two of them now depend on conditional State help to pay salaries.</dd></div>
           </dl>
         </div>
+      </div>
+    </section>
 
-        <h3 class="h3 tiers-title">How we got here</h3>
-        <ol class="timeline">
-          <li><time>March 2012</time><p>The Assembly passes the State Finance Commission Act (Act No. 4 of 2012). Rules follow in 2013.</p></li>
-          <li><time>February 2019</time><p>The 125th Constitution Amendment Bill, which would create finance commissions for Sixth Schedule states, is introduced in the Rajya Sabha. It is still pending.</p></li>
-          <li><time>November 2023</time><p>The evaluation study for the 16th Finance Commission records that Meghalaya has still not constituted its Commission.</p></li>
-          <li><time>August 2025</time><p>The High Court orders the State to set up the Police Accountability Commission under a 2010 Act it had ignored. The same month, the Cabinet offers ADCs salary support on condition of financial oversight.</p></li>
-          <li><time>February 2026</time><p>A ₹32,023 crore budget is tabled. The 40-40-20 formula is submitted at the pre-budget consultation, and the Budget Committee agrees to review it.</p></li>
-          <li><time>2026–31</time><p>The Union 16th Finance Commission allocates ₹1,479 crore to Meghalaya’s rural local bodies by its own formula. The State’s own money is still shared without one.</p></li>
+    <!-- What we ask -->
+    <section class="section" id="ask" aria-labelledby="ask-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <h2 id="ask-title" class="h2">What we are asking the court for</h2>
+          <p>Not a new law, and not to abolish any department. Only that the State obeys the law it already passed.</p>
+        </header>
+        <ol class="ask-steps">
+          <li><i data-lucide="landmark" aria-hidden="true"></i><h3>Set up the Commission</h3><p>An order to constitute the State Finance Commission within a fixed deadline.</p></li>
+          <li><i data-lucide="file-text" aria-hidden="true"></i><h3>Publish its formula</h3><p>The Commission recommends a fair share, and its report goes before the Assembly.</p></li>
+          <li><i data-lucide="sprout" aria-hidden="true"></i><h3>Money reaches the districts</h3><p>Funds flow to the councils’ own accounts every year, with public audits and village sign-off.</p></li>
         </ol>
       </div>
     </section>
 
     <!-- Plan -->
-    <section class="section" id="plan" aria-labelledby="plan-title">
+    <section class="section section-tint" id="plan" aria-labelledby="plan-title">
       <div class="wrap">
         <header class="sec-head">
-          <h2 id="plan-title" class="h2">The 40-40-20 formula</h2>
-          <p>Modelled on Union Finance Commission norms. Money is split by three measures, then locked so that most of it is spent on development.</p>
+          <h2 id="plan-title" class="h2">Our proposal: the 40-40-20 formula</h2>
+          <p>Modelled on how the Union Finance Commission shares money with the states. Drag the slider to see what each part would mean.</p>
         </header>
-
         <div class="formula">
           <div class="formula-bar" aria-hidden="true">
             <span style="flex:40">Population 40%</span>
@@ -408,7 +214,6 @@
             </div>
           </div>
         </div>
-
         <h3 class="h3 tiers-title">Who does what</h3>
         <ol class="tiers">
           <li>
@@ -427,14 +232,121 @@
       </div>
     </section>
 
-    <!-- Projections -->
-    <section class="section section-dark" id="projections" aria-labelledby="proj-title">
+    <!-- The full case -->
+    <section class="section" id="case" aria-labelledby="case-title">
       <div class="wrap">
-        <header class="sec-head">
-          <h2 id="proj-title" class="h2">What changes, and what could go wrong</h2>
-          <p>Five-year projections, and the pushback we expect from entrenched interests.</p>
+        <header class="sec-head sec-head-row">
+          <div>
+            <h2 id="case-title" class="h2">The full case</h2>
+            <p>For lawyers, journalists and anyone who wants the detail. Every claim links back to a source.</p>
+          </div>
+          <div class="kb-actions">
+            <button type="button" class="btn btn-quiet btn-small" data-accordion="open">Expand all</button>
+            <button type="button" class="btn btn-quiet btn-small" data-accordion="close">Collapse all</button>
+          </div>
         </header>
+        <div class="petitioners">
+          <p class="petitioners-label">Joint petitioners</p>
+          <ul>
+            <li><strong>Dr. Marc Nongmaithem</strong>, policy researcher and participant in the February 2026 pre-budget consultation</li>
+            <li><strong>Smti. Agnes Kharshiing</strong>, President of CSWO and anti-corruption campaigner</li>
+          </ul>
+        </div>
 
+        <div class="accordion">
+          <details>
+            <summary><span>Why this case is needed</span></summary>
+            <div class="acc-body acc-wide">
+        <div class="two-col">
+          <article class="prose">
+            <h3>The goal: keep the ship sailing, fix the plumbing</h3>
+            <p>
+              The petition seeks a <strong>writ of mandamus</strong> from the High Court of Meghalaya, and the Supreme Court of India if needed, to enforce <strong>the Meghalaya State Finance Commission Act, 2012 (Act No. 4 of 2012)</strong>.
+            </p>
+            <dl class="defs">
+              <dt>Formula devolution</dt>
+              <dd>Replace discretionary handouts with a 40-40-20 formula that pays straight into separate consolidated ADC accounts.</dd>
+              <dt>Three-tier administration</dt>
+              <dd>State officers stay in the Secretariat for technical and financial pre-audit. Final sanction moves to the ADCs and traditional bodies: Dorbar Shnongs, Nokmas and Dollois.</dd>
+              <dt>Audit locks</dt>
+              <dd>An 80:20 development-to-establishment spending cap on a tamper-proof ledger, with CAG audits and village social audits.</dd>
+            </dl>
+          </article>
+
+          <article class="prose">
+            <h3>The justification: hoarded budgets feed the mafias</h3>
+            <p>
+              Our case is that illegal syndicates and contractor capture grow where public funds never reach the community. 55 of the 60 Assembly seats are reserved for Scheduled Tribes, yet development money is still decided department by department in Shillong.
+            </p>
+            <dl class="defs">
+              <dt>Fiscal starvation</dt>
+              <dd>The three District Councils run on combined budgets of about ₹733 crore, under 3% of the 2024–25 state outlay of ₹25,574 crore. KHADC’s largest outside grant for 2026–27, ₹85.50 crore, comes from the Union Finance Commission, not the State.</dd>
+              <dt>A proposal on the table</dt>
+              <dd>The 40-40-20 formula was submitted at the 6 February 2026 pre-budget consultation. On 14 February the Finance Department’s Budget Committee agreed to review it for a separate-account mechanism. According to the petitioner, who attended, officials accepted that no formula is used today but made one conditional on consensus among all three ADCs.</dd>
+              <dt>Bailouts with strings</dt>
+              <dd>In August 2025 the Cabinet offered to pay ADC staff salaries on condition of financial reforms, including a Principal Secretary from the IAS or senior MCS to oversee each council’s finances. JHADC and GHADC accepted; KHADC rejected it in June 2026. Help with salaries is not a fair share of development funds.</dd>
+            </dl>
+          </article>
+        </div>
+            </div>
+          </details>
+
+          <details>
+            <summary><span>The dormant State Finance Commission Act, 2012</span></summary>
+            <div class="acc-body">
+              <p>In March 2012 the Meghalaya Legislative Assembly enacted Act No. 4 of 2012, and the Rules were notified in December 2013. Section 3(1) says the State Government <strong>shall</strong> constitute a State Finance Commission every five years to recommend a revenue-sharing formula for traditional bodies, municipalities and Autonomous District Councils.</p>
+              <p>Meghalaya is exempt from the Constitution’s own State Finance Commission requirement (Article 243M), so this Act is the State binding itself. The evaluation study prepared for the 16th Finance Commission records that, as of November 2023, the Commission had still not been constituted. An earlier attempt in January 2004 appointed a chairman and no other members.</p>
+              <p class="note">On 18 August 2025 the High Court of Meghalaya (Chief Justice I.P. Mukerji and Justice W. Diengdoh) ordered the State to constitute the Police Accountability Commission under the Meghalaya Police Act, 2010 within four months, rejecting the argument that other laws made it unnecessary. The State was “free to amend or repeal” the Act, “but till it is not done, the directions in our order have to be complied with.” The same reasoning applies here.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><span>DCA gatekeeping and Paragraph 9 mineral royalties</span></summary>
+            <div class="acc-body">
+              <p>The District Council Affairs Department does not run development schemes. It processes discretionary grants-in-aid, subject to Finance Department veto under Rule 4 of the Rules of Executive Business.</p>
+              <p>Under Paragraph 9 of the Sixth Schedule, District Councils are entitled to a share of royalties from mineral licences and leases in their areas, but only “as may be agreed upon” with the State, with disputes going to the Governor. There is no formula, so each council’s share is left to negotiation and delay.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><span>Article 275(1) tribal grants routed around the councils</span></summary>
+            <div class="acc-body">
+              <p>Article 275(1) provides Union grants-in-aid for the welfare of Scheduled Tribes and for raising the level of administration in tribal areas. The Ministry of Tribal Affairs releases this money to the State Government, not to the District Councils.</p>
+              <p>ADCs cannot submit proposals directly. Projects are chosen and run by State line departments such as PWD, PHE and Education, so the councils elected to govern tribal areas have no say over money meant for those areas.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><span>Civic gaps in Iewduh and New Shillong</span></summary>
+            <div class="acc-body">
+              <p>The Supreme Court held in 1975 that Mawkhar, including Iewduh (Bara Bazar), was never part of Shillong Municipality. The market falls under Hima Mylliem within KHADC’s territory, so the municipal board does not maintain it, and the council has no formula-based civic budget to do so. Police Bazar gets municipal upkeep while the tribal market next to it decays.</p>
+              <p>New Shillong Township is being built by a State agency, the New Shillong Township Development Authority, on land in the Khasi Hills. Neither an elected municipal body nor the District Council controls its civic budget.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><span>Why Paragraph 12A cannot block this PIL</span><em class="tag">Constitutional</em></summary>
+            <div class="acc-body">
+              <p>Some fear the Cabinet and Governor will use Paragraph 12A of the Sixth Schedule to override tribal fiscal autonomy. But Paragraph 12A only gives State Assembly laws precedence over District Council laws.</p>
+              <p class="note">This PIL enforces Act No. 4 of 2012, a law passed by the Meghalaya Legislative Assembly itself. Neither the Executive nor the Governor can use Paragraph 12A to disobey the State’s own statute.</p>
+            </div>
+          </details>
+          <details>
+            <summary><span>How we got here: a timeline</span></summary>
+            <div class="acc-body acc-wide">
+        <ol class="timeline">
+          <li><time>March 2012</time><p>The Assembly passes the State Finance Commission Act (Act No. 4 of 2012). Rules follow in 2013.</p></li>
+          <li><time>February 2019</time><p>The 125th Constitution Amendment Bill, which would create finance commissions for Sixth Schedule states, is introduced in the Rajya Sabha. It is still pending.</p></li>
+          <li><time>November 2023</time><p>The evaluation study for the 16th Finance Commission records that Meghalaya has still not constituted its Commission.</p></li>
+          <li><time>August 2025</time><p>The High Court orders the State to set up the Police Accountability Commission under a 2010 Act it had ignored. The same month, the Cabinet offers ADCs salary support on condition of financial oversight.</p></li>
+          <li><time>February 2026</time><p>A ₹32,023 crore budget is tabled. The 40-40-20 formula is submitted at the pre-budget consultation, and the Budget Committee agrees to review it.</p></li>
+          <li><time>2026–31</time><p>The Union 16th Finance Commission allocates ₹1,479 crore to Meghalaya’s rural local bodies by its own formula. The State’s own money is still shared without one.</p></li>
+        </ol>
+            </div>
+          </details>
+          <details>
+            <summary><span>What changes, and what could go wrong</span></summary>
+            <div class="acc-body acc-wide">
         <div class="proj">
           <div>
             <p class="proj-num">₹5,000–8,000 Cr</p>
@@ -452,7 +364,6 @@
             <p>Secretariat pre-audit, ADC execution and village social audit make kickbacks far harder to hide than in Secretariat files.</p>
           </div>
         </div>
-
         <div class="table-wrap" tabindex="0" role="region" aria-label="Pros and cons by policy area">
           <table>
             <thead>
@@ -482,17 +393,11 @@
             </tbody>
           </table>
         </div>
-      </div>
-    </section>
-
-    <!-- Evidence -->
-    <section class="section" id="evidence" aria-labelledby="evidence-title">
-      <div class="wrap">
-        <header class="sec-head">
-          <h2 id="evidence-title" class="h2">The evidence</h2>
-          <p>The statutes, rules and official reports the petition relies on. Each opens the source PDF in a new tab.</p>
-        </header>
-
+            </div>
+          </details>
+          <details>
+            <summary><span>The evidence: laws, rules and reports</span></summary>
+            <div class="acc-body acc-wide">
         <ul class="docs">
           <li>
             <a href="https://meglaw.gov.in/acts/2012.pdf" target="_blank" rel="noopener noreferrer">
@@ -551,6 +456,9 @@
             </a>
           </li>
         </ul>
+            </div>
+          </details>
+        </div>
       </div>
     </section>
 
