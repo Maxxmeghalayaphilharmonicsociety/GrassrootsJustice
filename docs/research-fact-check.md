@@ -137,3 +137,4 @@ The State will argue that ADCs can't be trusted with money: salary arrears, unau
 - ScienceDirect — stunting clusters in NE India: https://www.sciencedirect.com/science/article/pii/S2213398422002007
 - NHSRC Meghalaya health dossier: https://nhsrcindia.org/sites/default/files/practice_image/HealthDossier2021/Meghalaya.pdf
 - The Hans India — Telangana SFC formed after HC order: https://www.thehansindia.com/posts/index/telangana/2017-12-30/telanganastate-finance-commission-formed/348942
+- PRS — Report of the 16th Finance Commission (2026–31), devolution criteria: https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31

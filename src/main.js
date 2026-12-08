@@ -3,7 +3,7 @@ import QRCode from "qrcode";
 import { campaign } from "./config.js";
 import { buildUpiUri, parseAmount, formatINR, isValidUpiId } from "./upi.js";
 import { createTreeScene } from "./tree.js";
-import { createIcons, ScrollText, Hourglass, TrendingDown, Gavel, Landmark, FileText, Sprout } from "lucide";
+import { createIcons, ScrollText, Hourglass, TrendingDown, Gavel, Landmark, FileText, Sprout, Check, X } from "lucide";
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -207,7 +207,7 @@ function initContribute() {
 
 initTree();
 createIcons({
-  icons: { ScrollText, Hourglass, TrendingDown, Gavel, Landmark, FileText, Sprout },
+  icons: { ScrollText, Hourglass, TrendingDown, Gavel, Landmark, FileText, Sprout, Check, X },
   attrs: { "stroke-width": 1.6 },
 });
 initAccordion();

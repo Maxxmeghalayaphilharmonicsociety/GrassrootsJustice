@@ -879,3 +879,130 @@ tbody td:nth-child(3) { box-shadow: inset 3px 0 0 var(--maroon); padding-left: 1
   .tree-pin { font-size: 0.62rem; padding: 0.25rem 0.45rem; }
   .tree-badge { font-size: 0.62rem; padding: 0.2rem 0.5rem; }
 }
+
+/* Why a court ----------------------------------------------------- */
+.why-cards {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.why-cards li {
+  border-top: 3px solid var(--stone);
+  padding-top: 1.1rem;
+}
+.why-cards li:nth-child(2) { border-top-color: var(--maroon); }
+.why-cards li:nth-child(3) { border-top-color: var(--river); }
+.why-kicker {
+  display: block;
+  font-size: var(--s-14);
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--lichen);
+  margin-bottom: 0.4rem;
+}
+.why-cards li:nth-child(2) .why-kicker { color: var(--maroon); }
+.why-cards li:nth-child(3) .why-kicker { color: var(--river-deep); }
+.why-cards h3 {
+  font-size: clamp(1.4rem, 2.2vw, 1.75rem);
+  font-weight: 850;
+  font-stretch: 72%;
+  line-height: 1.1;
+  margin-bottom: 0.6rem;
+}
+.why-cards p { color: #3a484d; }
+
+/* Why a formula ---------------------------------------------------- */
+.compare {
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+.compare-row {
+  display: grid;
+  grid-template-columns: 0.8fr 1fr 1fr;
+}
+.compare-row + .compare-row { border-top: 1px solid var(--rule); }
+.compare-row > span { padding: 1rem 1.25rem; }
+.compare-row > [role="rowheader"] { font-weight: 750; align-self: center; }
+.compare-head > span {
+  font-weight: 800;
+  font-size: var(--s-16);
+  padding-block: 0.85rem;
+}
+.compare-head .c-today { background: #b5452f; color: #fff; }
+.compare-head .c-formula { background: #3f8a3f; color: #fff; }
+.compare .c-today:not([role="columnheader"]) { background: #fbf1ee; color: #5a2a20; }
+.compare .c-formula:not([role="columnheader"]) { background: #f1f8ec; color: #1f4a22; }
+.compare [role="cell"] { display: flex; gap: 0.6rem; align-items: flex-start; }
+.compare [role="cell"] svg { flex: none; width: 1.25rem; height: 1.25rem; margin-top: 0.15rem; stroke-width: 2.6; }
+.compare .c-today svg { color: #b5452f; }
+.compare .c-formula svg { color: #3f8a3f; }
+
+.precedent {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 2.5rem;
+  align-items: center;
+  margin-top: 3rem;
+}
+.precedent .h3 { margin-bottom: 0.6rem; }
+.precedent p { color: #3a484d; margin-bottom: 0.6rem; }
+.fc-bar { display: flex; gap: 2px; height: 2.4rem; border-radius: 6px; overflow: hidden; }
+.fc-bar span {
+  flex: var(--w) 1 0;
+  display: grid;
+  place-items: center;
+  font-size: var(--s-14);
+  font-weight: 800;
+  color: #fff;
+  min-width: 0;
+}
+.w1 { background: #c99a1e; }
+.w2 { background: #3f8a3f; }
+.w3 { background: #6b8f71; }
+.w4 { background: #1f7a78; }
+.w5 { background: #2f5d3a; }
+.w6 { background: #536267; }
+.fc-bar .w1 { color: #1c2529; }
+.fc-legend {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.7rem;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 0.35rem 1.25rem;
+  font-size: var(--s-14);
+  justify-content: start;
+}
+.fc-legend li { display: flex; gap: 0.45rem; align-items: center; }
+.fc-legend i { width: 0.7rem; height: 0.7rem; border-radius: 2px; display: inline-block; }
+
+.objections-title { margin: 3rem 0 1rem; }
+.objections { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.objections > div {
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--river);
+  border-radius: 8px;
+  padding: 1.1rem 1.25rem;
+}
+.objections dt { font-weight: 750; font-style: italic; margin-bottom: 0.4rem; }
+.objections dd { margin: 0; color: #3a484d; }
+
+@media (max-width: 1000px) {
+  .why-cards, .objections { grid-template-columns: 1fr; }
+  .precedent { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+@media (max-width: 680px) {
+  .compare-row { grid-template-columns: 1fr 1fr; }
+  .compare-row > [role="rowheader"] { grid-column: 1 / -1; padding-bottom: 0.25rem; background: #f5f7f7; }
+  .compare-head > span:first-child { display: none; }
+  .compare-row > span { padding: 0.75rem 0.8rem; font-size: var(--s-14); }
+  .compare [role="cell"] svg { width: 1rem; height: 1rem; }
+  .fc-legend { grid-template-columns: repeat(2, auto); }
+  .fc-bar span { font-size: 0.7rem; }
+}
