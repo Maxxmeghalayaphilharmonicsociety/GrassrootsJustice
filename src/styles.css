@@ -426,6 +426,49 @@ strong { font-weight: 650; }
   color: #3a484d;
 }
 
+/* Who is left behind ----------------------------------------------- */
+.need {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+.need-chart-title { font-weight: 700; margin-bottom: 1.25rem; }
+.hbar {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr) 4.5rem;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 0.55rem;
+  border-bottom: 1px solid var(--rule);
+}
+.hbar-label { font-weight: 600; }
+.hbar-track { height: 1.75rem; background: var(--paper); }
+.hbar-fill {
+  display: block;
+  height: 100%;
+  width: calc(var(--v) * 1%);
+  background: var(--lichen);
+}
+.hbar.is-worst .hbar-fill { background: var(--maroon); }
+.hbar.is-worst .hbar-label, .hbar.is-worst .hbar-val { color: var(--maroon); }
+.hbar-val { font-weight: 750; font-variant-numeric: tabular-nums; text-align: right; font-size: var(--s-18); }
+.need-source { font-size: var(--s-12); color: var(--lichen); margin-top: 0.75rem; }
+.need-facts { display: grid; gap: 1.5rem; }
+.need-facts dt { font-weight: 700; font-size: var(--s-18); }
+.need-facts dd { color: #3a484d; margin-top: 0.2rem; }
+
+.timeline { list-style: none; padding: 0; border-top: 1px solid var(--rule); }
+.timeline li {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  gap: 1.5rem;
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--rule);
+}
+.timeline time { font-weight: 750; font-stretch: 85%; font-size: var(--s-18); color: var(--river-deep); }
+.timeline p { max-width: var(--measure); color: #3a484d; }
+
 /* Formula + simulator ---------------------------------------------- */
 .formula-bar {
   display: flex;
@@ -587,6 +630,7 @@ tbody td:nth-child(3) { box-shadow: inset 3px 0 0 #c0505f; padding-left: 1rem; }
 .doc-kind { font-size: var(--s-14); color: var(--maroon); font-weight: 600; }
 .doc-title { font-size: var(--s-18); font-weight: 700; color: var(--river-deep); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 0.2em; transition: text-decoration-color 0.15s; }
 .docs a:hover .doc-title { text-decoration-color: currentColor; }
+.docs a[data-kind="page"] .doc-title::after { content: ""; }
 .doc-title::after { content: " (PDF)"; font-weight: 500; font-size: var(--s-14); color: var(--lichen); }
 .doc-desc { color: var(--lichen); }
 
@@ -735,7 +779,7 @@ tbody td:nth-child(3) { box-shadow: inset 3px 0 0 #c0505f; padding-left: 1rem; }
 @media (max-width: 1000px) {
   .topnav { display: none; }
   .topbar-inner .btn { margin-left: auto; }
-  .hero-grid, .two-col, .sim, .roadmap-grid, .footer-grid { grid-template-columns: 1fr; }
+  .hero-grid, .two-col, .sim, .roadmap-grid, .footer-grid, .need { grid-template-columns: 1fr; }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .give { position: static; }
   .tiers, .proj { grid-template-columns: 1fr; gap: 2rem; }
@@ -749,6 +793,8 @@ tbody td:nth-child(3) { box-shadow: inset 3px 0 0 #c0505f; padding-left: 1rem; }
   .sim-bars { flex-wrap: wrap; }
   .sim-bars .bar { flex-basis: 100% !important; }
   .footer-facts > div { grid-template-columns: 1fr; gap: 0; }
+  .timeline li { grid-template-columns: 1fr; gap: 0.25rem; }
+  .hbar { grid-template-columns: 6.5rem minmax(0, 1fr) 4rem; gap: 0.6rem; }
   .plumbing-head figcaption { font-size: var(--s-21); }
   .swipe-hint { display: block; }
 }

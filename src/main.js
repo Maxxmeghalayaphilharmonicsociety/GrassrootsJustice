@@ -11,12 +11,12 @@ const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const steps = {
   broken: [
     ["Money stays at the top", "State and Union funds sit with Shillong Secretariat departments. No formula decides how they are shared."],
-    ["Departments hold the tap", "DCA and the Finance Department keep a discretionary veto under Rule 4. KHADC gets under 0.3% (₹85.50 crore)."],
-    ["Royalties and grants leak", "Paragraph 9 royalty reconciliations stall, and Article 275(1) tribal grants are absorbed by line departments."],
-    ["Councils and villages run dry", "ADC staff go unpaid, New Shillong and Iewduh get no civic funds, and illegal syndicates fill the gap."],
+    ["Departments hold the tap", "DCA and the Finance Department must approve spending under Rule 4. The three councils’ budgets add up to under 3% of state spending."],
+    ["Royalties and grants leak", "Paragraph 9 royalty shares are left to negotiation, and Article 275(1) tribal grants are spent by state departments, not the councils."],
+    ["Councils and villages run dry", "ADC salaries fall into arrears, Iewduh has no civic budget, and West Khasi Hills, the poorest district, grew poorer."],
   ],
   fixed: [
-    ["The Act sets the formula", "Enforcing Act No. 4 of 2012 moves 25–35% of the divisible pool into separate ADC accounts by the 40-40-20 formula."],
+    ["The Act sets the formula", "Enforcing Act No. 4 of 2012 sets up the Commission, which recommends a share for separate ADC accounts. We propose the 40-40-20 formula."],
     ["Secretariat checks, fast", "Officers verify rates and PFMS entries within 15 working days, with no power to veto projects."],
     ["Councils decide and build", "The elected ADC Executive gives final sanction; 80% of funds are locked for capital works."],
     ["Villages sign off", "Headmen, Nokmas and Dollois receive an honorarium and co-sign a social audit before any contractor is paid."],
