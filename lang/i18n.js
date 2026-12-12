@@ -1,12 +1,12 @@
 /* Grassroots Justice: language switcher.
-   English is the page itself. Khasi, Hindi and Bengali live in lang/kha.js, lang/hi.js and lang/bn.js,
+   English is the page itself. Khasi, Hindi, Bengali and Manipuri (Meiteilon in Latin script) live in lang/kha.js, lang/hi.js, lang/bn.js and lang/mni.js,
    each a map from a key (the data-i18n attribute on an element) to that element's translated HTML.
    A key missing from a language falls back to English, so a translation can be fixed one line at a time.
-   The choice is saved in localStorage; ?lang=kha|hi|bn|en in the URL also sets it. */
+   The choice is saved in localStorage; ?lang=kha|hi|bn|mni|en in the URL also sets it. */
 (function () {
-  var LANGS = { en: "English", kha: "Khasi", hi: "हिन्दी", bn: "বাংলা" };
-  var SHORT = { en: "EN", kha: "KHA", hi: "हिं", bn: "বাং" };
-  var HTML_LANG = { en: "en", kha: "kha", hi: "hi", bn: "bn" };
+  var LANGS = { en: "English", kha: "Khasi", hi: "हिन्दी", bn: "বাংলা", mni: "Manipuri" };
+  var SHORT = { en: "EN", kha: "KHA", hi: "हिं", bn: "বাং", mni: "MNI" };
+  var HTML_LANG = { en: "en", kha: "kha", hi: "hi", bn: "bn", mni: "mni-Latn" };
   var KEY = "gj-lang";
   var dict = {};        // dict[lang][key] -> HTML
   var en = {};          // English for keys registered by the page script (GJT)
